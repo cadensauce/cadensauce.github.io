@@ -26,12 +26,5 @@ const PROJECTS = [
     url: "https://cadensauce.github.io/classroom-hub/",
     icon: '<svg viewBox="0 0 32 32"><rect x="3.5" y="3.5" width="25" height="25" rx="8.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="16" cy="16" r="4.2" fill="currentColor"/></svg>',
     repo: "cadensauce/classroom-hub"
-  },
-  {
-    name: "Incremental (WIP)",
-    desc: "Incremental game on Roblox: earn cash, buy upgrades that grow your income, then rebirth for a permanent boost.",
-    status: "In development",
-    roblox: "116828189545156",
-    notes: ["Roblox", "Incremental"]
   }
 ];
