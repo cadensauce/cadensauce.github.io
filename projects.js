@@ -26,5 +26,14 @@ const PROJECTS = [
     url: "https://cadensauce.github.io/classroom-hub/",
     icon: '<svg viewBox="0 0 32 32"><rect x="3.5" y="3.5" width="25" height="25" rx="8.5" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="16" cy="16" r="4.2" fill="currentColor"/></svg>',
     repo: "cadensauce/classroom-hub"
+  },
+  {
+    name: "Halcyra",
+    desc: "Idle incremental game: grow from Earth across 10 worlds, each with its own currency, then rebirth and prestige to go further.",
+    status: "Live",
+    url: "https://cadensauce.github.io/halcyra/",
+    icon: "https://cadensauce.github.io/halcyra/icon.svg",
+    repo: "cadensauce/halcyra",
+    notes: ["Web", "PC", "Mobile"]
   }
 ];
