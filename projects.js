@@ -28,12 +28,12 @@ const PROJECTS = [
     repo: "cadensauce/classroom-hub"
   },
   {
-    name: "Halcyra",
-    desc: "Idle incremental game: grow from Earth across 10 worlds, each with its own currency, then rebirth and prestige to go further.",
+    name: "Kairos",
+    desc: "Free chess practice: play bots of every strength and review your games move by move.",
     status: "Live",
-    url: "https://cadensauce.github.io/halcyra/",
-    icon: "https://cadensauce.github.io/halcyra/icon.svg",
-    repo: "cadensauce/halcyra",
-    notes: ["Web", "PC", "Mobile"]
+    url: "https://cadensauce.github.io/kairos/",
+    icon: "https://cadensauce.github.io/kairos/icon-192.png",
+    repo: "cadensauce/kairos",
+    notes: ["Chess", "Web"]
   }
 ];
